@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open the Shop: S3 static website with ACLs</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div><h1>AravindKumar opens his shop on S3</h1><p>Host a static website with ACLs, no bucket policy. #Buildwithvinit</p></div><button id="theme">Light / dark</button></header>
+<div class="layout">
+<nav id="steps" aria-label="Steps"></nav>
+<main>
+<div class="controls"><button id="prev">Previous</button><button id="next">Next</button><button id="play" aria-pressed="false">Auto-play</button><button id="reset">Reset</button></div>
+<ul id="legend" aria-label="Moving objects"></ul>
+<div class="stage" tabindex="0"><svg id="svg" viewBox="0 0 1100 620" role="img" aria-label="Diagram of files moving from a home computer to an S3 bucket and visitors"></svg></div>
+<section id="card" aria-live="polite"></section>
+</main>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
